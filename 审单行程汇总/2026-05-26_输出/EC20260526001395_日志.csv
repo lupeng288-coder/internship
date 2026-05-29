@@ -1,0 +1,6 @@
+﻿file_type,filename,ticket_type,score,status,trip_summary,route,hotel,reasons
+PDF,20260526144658636.pdf,,50,LOW_CONFIDENCE,,,,未识别路线
+PDF,20260526144418943.pdf,,50,LOW_CONFIDENCE,,,,未识别路线
+API,20260526144600498.jpg,,50,LOW_CONFIDENCE,这是一张2014年2月11日开具的消费票据，金额为1400.2元，记录了相关服务费用的明细。,,,未识别路线
+API,20260526144600827.jpg,,50,LOW_CONFIDENCE,这是一张深圳市出租汽车专用发票，记录了2026年4月1日的一次出租车行程，总金额288.00元。,,,未识别路线
+API,20260526144559303.jpg,,30,LOW_CONFIDENCE,这是一张内容不够清晰的中文票据/凭证，具体类型和详细信息无法准确识别,,,未识别路线; 未识别日期

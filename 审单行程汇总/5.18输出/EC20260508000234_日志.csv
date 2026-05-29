@@ -1,0 +1,22 @@
+﻿file_type,filename,ticket_type,score,status,trip_summary,route,hotel,reasons
+PDF,20260508152143521.pdf,,50,LOW_CONFIDENCE,,,,未识别路线
+PDF,20260508151430914.pdf,,50,LOW_CONFIDENCE,,,,未识别路线
+PDF,IT-2.11行程单-19.8元.pdf,,100,LOCAL_OK,2026-04-02 拱北公交站 -> 地铁站,拱北公交站 -> 地铁站,,
+PDF,20260508152339394.pdf,,50,LOW_CONFIDENCE,,,,未识别路线
+PDF,20260514163415556.pdf,,50,LOW_CONFIDENCE,,,,未识别路线
+PDF,20260508151915505.pdf,,50,LOW_CONFIDENCE,,,,未识别路线
+PDF,IT-04.01行程单--39.8元.pdf,,100,LOCAL_OK,2026-04-02 胜地铁站,胜地铁站,,
+PDF,20260508151609790.pdf,,50,LOW_CONFIDENCE,,,,未识别路线
+PDF,0513徐萍用车记录(1).pdf,,0,LOW_CONFIDENCE,,,,未识别路线; 未识别日期; 文本过短
+PDF,IT4.1滴滴出行行程报销单-2026-04-01-13元.pdf,,50,LOW_CONFIDENCE,,,,未识别路线
+PDF,20260508151513212.pdf,,100,LOCAL_OK,2026-03-25 龙胜地铁站 -> 出口公交站,龙胜地铁站 -> 出口公交站,,
+PDF,IT3.25-3.31网约车行程报销单--59.40元.pdf,,100,LOCAL_OK,2026-04-02 龙胜地铁站 -> 出口公交站,龙胜地铁站 -> 出口公交站,,
+PDF,20260514162926157.pdf,,50,LOW_CONFIDENCE,,,,未识别路线
+PDF,20260508151705311.pdf,,50,LOW_CONFIDENCE,,,,未识别路线
+PDF,20260508151344623.pdf,,50,LOW_CONFIDENCE,,,,未识别路线
+PDF,20260514162925115.pdf,,50,LOW_CONFIDENCE,,,,未识别路线
+PDF,20260509090612742.pdf,,50,LOW_CONFIDENCE,,,,未识别路线
+API,4.2晁丰车行.jpg,,100,LOCAL_OK,2016年4月2日 金峰公司 -> 佛山 -> 珠海 -> 金峰公司 -> 佛山,金峰公司 -> 佛山 -> 珠海 -> 金峰公司 -> 佛山,,
+API,20260508152250573.jpg,,50,LOW_CONFIDENCE,这是一张广东省公路建设有限公司珠海段分公司于2026年4月28日开具的过路过桥通行费发票。,,,未识别路线
+API,20260508152219107.jpg,,100,LOCAL_OK,2020年4月28日 洪湾站 -> 碧江站,洪湾站 -> 碧江站,,
+API,0.jpg,,80,MANUAL_CHECK,4月29日 公司 -> 珠海方达成大厦,公司 -> 珠海方达成大厦,,未识别日期

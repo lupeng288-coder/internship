@@ -1,0 +1,4 @@
+﻿file_type,filename,ticket_type,score,status,trip_summary,route,hotel,reasons
+PDF,滴滴出行行程报销单 (2).pdf,,50,LOW_CONFIDENCE,,,,未识别路线
+PDF,20260523094402193.pdf,,50,LOW_CONFIDENCE,,,,未识别路线
+API,支付记录.docx,,0,API_PARSE_ERROR,,,,API识别成功但JSON解析失败

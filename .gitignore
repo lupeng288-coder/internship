@@ -1,0 +1,15 @@
+# Mac system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Office temporary lock files
+~$*
+
+# Claude internal files
+.claude/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo

@@ -1,0 +1,16 @@
+﻿file_type,filename,ticket_type,score,status,trip_summary,route,hotel,reasons
+PDF,20260522113352974.pdf,,50,LOW_CONFIDENCE,,,,未识别路线
+PDF,滴滴出行行程报销单C.pdf,,100,LOCAL_OK,2026-05-22 明珠站 -> 进站,明珠站 -> 进站,,
+PDF,20260522115116384.pdf,铁路电子客票,100,LOCAL_OK,2026年05月21日 广州南站 -> 明珠站,广州南站 -> 明珠站,,
+PDF,滴滴出行行程报销单B.pdf,,100,LOCAL_OK,2026-05-22 地铁站,地铁站,,
+PDF,滴滴出行行程报销单A.pdf,,100,LOCAL_OK,2026-05-22 市广州南站,市广州南站,,
+PDF,20260522113351588.pdf,,50,LOW_CONFIDENCE,,,,未识别路线
+PDF,20260522115115363.pdf,铁路电子客票,100,LOCAL_OK,2026年05月21日 明珠站 -> 广州南站,明珠站 -> 广州南站,,
+PDF,20260522113352131.pdf,,50,LOW_CONFIDENCE,,,,未识别路线
+PDF,20260522114030759.pdf,,50,LOW_CONFIDENCE,,,,未识别路线
+PDF,20260522112945746.pdf,,50,LOW_CONFIDENCE,,,,未识别路线
+PDF,20260522114030824.pdf,,50,LOW_CONFIDENCE,,,,未识别路线
+PDF,20260522114031441.pdf,,50,LOW_CONFIDENCE,,,,未识别路线
+PDF,20260522113351534.pdf,,50,LOW_CONFIDENCE,,,,未识别路线
+API,20260522113243603.jpg,,50,LOW_CONFIDENCE,这是一张珠海市出租车（的士）行程收据，记录了2026年4月17日的一次出租车服务，车费为41元。,,,未识别路线
+API,20260522113312116.jpg,,50,LOW_CONFIDENCE,这是一张2026年03月19日珠海市全兴汽车出租公司出租车票据，车次行驶11.8公里，总费用37元。,,,未识别路线

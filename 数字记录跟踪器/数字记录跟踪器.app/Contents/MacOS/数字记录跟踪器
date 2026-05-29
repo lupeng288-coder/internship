@@ -1,0 +1,2 @@
+#!/bin/bash
+exec /opt/anaconda3/bin/python3 "/Users/pp/Desktop/Internship/盈峰/数字记录跟踪器/数字记录追踪器_CustomTkinter.py"

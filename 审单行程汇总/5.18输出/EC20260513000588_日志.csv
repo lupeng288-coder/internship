@@ -1,0 +1,6 @@
+﻿file_type,filename,ticket_type,score,status,trip_summary,route,hotel,reasons
+PDF,20260513133953944.pdf,,50,LOW_CONFIDENCE,,,,未识别路线
+PDF,20260513134005366.pdf,,50,LOW_CONFIDENCE,,,,未识别路线
+PDF,20260513133940398.pdf,,50,LOW_CONFIDENCE,,,,未识别路线
+PDF,20260513133908587.pdf,铁路电子客票,100,LOCAL_OK,2026年05月11日 福田站 -> 广州南站,福田站 -> 广州南站,,
+PDF,20260513133922393.pdf,铁路电子客票,100,LOCAL_OK,2026年05月11日 广州南站 -> 深圳北站,广州南站 -> 深圳北站,,

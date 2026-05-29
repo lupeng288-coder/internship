@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>数字记录跟踪器 — 北欧冷调风示意图</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: #E8EAEE;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    font-family: -apple-system, "SF Pro Display", "Helvetica Neue", sans-serif;
+    padding: 40px 20px;
+  }
+
+  /* ── 窗口外壳 ── */
+  .window {
+    width: 860px;
+    background: #F2F4F7;
+    border-radius: 14px;
+    box-shadow: 0 20px 60px rgba(60,80,110,0.18);
+    overflow: hidden;
+  }
+
+  /* ── 标题栏 ── */
+  .titlebar {
+    background: #EAECF0;
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-bottom: 1px solid #D8DCE4;
+  }
+  .dot { width: 12px; height: 12px; border-radius: 50%; }
+  .dot.r { background: #D0827A; }
+  .dot.y { background: #C9B67A; }
+  .dot.g { background: #7AAF8C; }
+  .title-text {
+    flex: 1;
+    text-align: center;
+    font-size: 13px;
+    font-weight: 500;
+    color: #7A8599;
+    letter-spacing: 0.06em;
+  }
+
+  /* ── 内容区 ── */
+  .content { padding: 28px 32px 24px; }
+
+  /* ── 输入行 ── */
+  .input-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 24px;
+  }
+  .input-label {
+    font-size: 12px;
+    font-weight: 500;
+    color: #8A95A8;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+  .input-field {
+    flex: 1;
+    background: #FFFFFF;
+    border: 1px solid #D4D9E3;
+    border-radius: 7px;
+    padding: 9px 14px;
+    font-size: 14px;
+    color: #3A4458;
+    outline: none;
+    letter-spacing: 0.02em;
+  }
+  .input-field::placeholder { color: #B8C0CE; }
+
+  .btn {
+    padding: 9px 18px;
+    border-radius: 7px;
+    border: none;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+  }
+  .btn-primary {
+    background: #5B7FA6;
+    color: #F2F4F7;
+  }
+  .btn-ghost {
+    background: transparent;
+    color: #8A95A8;
+    border: 1px solid #D4D9E3;
+  }
+  .btn-folder {
+    background: transparent;
+    color: #8A95A8;
+    border: 1px solid #D4D9E3;
+    margin-left: auto;
+  }
+
+  /* ── 分隔线 ── */
+  .divider {
+    height: 1px;
+    background: #D8DCE4;
+    margin-bottom: 0;
+  }
+
+  /* ── 表格 ── */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.5px;
+  }
+  thead tr {
+    background: #EAECF0;
+  }
+  thead th {
+    padding: 11px 16px;
+    text-align: center;
+    font-size: 11px;
+    font-weight: 600;
+    color: #8A95A8;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    border-bottom: 1px solid #D8DCE4;
+  }
+  tbody tr {
+    border-bottom: 1px solid #E4E7EE;
+    transition: background 0.15s;
+  }
+  tbody tr:hover { background: #ECEEF3; }
+  tbody td {
+    padding: 13px 16px;
+    text-align: center;
+    color: #3A4458;
+    font-weight: 400;
+  }
+  tbody td.num { font-weight: 500; color: #2C3547; letter-spacing: 0.03em; }
+  tbody td.time { color: #8A95A8; font-size: 12.5px; }
+  tbody td.days { font-weight: 500; }
+
+  /* 状态颜色 */
+  tr.normal td.days { color: #7AAF8C; }
+  tr.warning { background: #F7F4EC; }
+  tr.warning td.days { color: #B89A5A; }
+  tr.overdue { background: #F5EEED; }
+  tr.overdue td.num, tr.overdue td.days { color: #A05A54; }
+  tr.overdue td { color: #A05A54; }
+
+  /* ── 底部栏 ── */
+  .bottom-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 32px;
+    background: #EAECF0;
+    border-top: 1px solid #D8DCE4;
+  }
+  .btn-delete {
+    background: transparent;
+    color: #A05A54;
+    border: 1px solid #CDB8B6;
+    padding: 7px 16px;
+    border-radius: 7px;
+    font-size: 12.5px;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    cursor: pointer;
+  }
+  .status {
+    font-size: 11.5px;
+    color: #9AA3B2;
+    letter-spacing: 0.04em;
+  }
+  .sync-badge {
+    display: inline-block;
+    background: #7AAF8C22;
+    color: #5A9470;
+    border: 1px solid #7AAF8C66;
+    border-radius: 5px;
+    padding: 3px 10px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    margin-left: 12px;
+  }
+</style>
+</head>
+<body>
+<div class="window">
+
+  <!-- 标题栏 -->
+  <div class="titlebar">
+    <div class="dot r"></div>
+    <div class="dot y"></div>
+    <div class="dot g"></div>
+    <div class="title-text">数字记录跟踪器</div>
+  </div>
+
+  <!-- 内容 -->
+  <div class="content">
+
+    <!-- 输入行 -->
+    <div class="input-row">
+      <span class="input-label">数字串</span>
+      <input class="input-field" type="text" placeholder="在此输入数字串…" readonly>
+      <button class="btn btn-primary">添加</button>
+      <button class="btn btn-ghost">刷新</button>
+      <button class="btn btn-ghost">打开文件</button>
+      <button class="btn btn-folder">选择文件夹</button>
+    </div>
+
+    <!-- 表格 -->
+    <div class="divider"></div>
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>数字串</th>
+          <th>录入时间</th>
+          <th>距录入天数</th>
+          <th>备注</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr class="normal">
+          <td style="color:#B8C0CE">01</td>
+          <td class="num">482910374</td>
+          <td class="time">2026-05-21 09:14:02</td>
+          <td class="days">1 天</td>
+          <td style="color:#B8C0CE">—</td>
+        </tr>
+        <tr class="normal">
+          <td style="color:#B8C0CE">02</td>
+          <td class="num">661038274</td>
+          <td class="time">2026-05-18 14:30:55</td>
+          <td class="days">4 天</td>
+          <td style="color:#3A4458">季度结算</td>
+        </tr>
+        <tr class="warning">
+          <td style="color:#B8C0CE">03</td>
+          <td class="num">390274816</td>
+          <td class="time">2026-05-16 11:02:37</td>
+          <td class="days">6 天 ⚠</td>
+          <td style="color:#B8C0CE">—</td>
+        </tr>
+        <tr class="overdue">
+          <td style="color:#A05A54">04</td>
+          <td class="num">748201938</td>
+          <td class="time">2026-05-10 08:45:19</td>
+          <td class="days">12 天 !</td>
+          <td style="color:#A05A54">待跟进</td>
+        </tr>
+        <tr class="overdue">
+          <td style="color:#A05A54">05</td>
+          <td class="num">102938475</td>
+          <td class="time">2026-05-08 17:22:04</td>
+          <td class="days">14 天 !</td>
+          <td style="color:#B8C0CE">—</td>
+        </tr>
+      </tbody>
+    </table>
+
+  </div>
+
+  <!-- 底部栏 -->
+  <div class="bottom-bar">
+    <button class="btn-delete">删除选中</button>
+    <div>
+      <span class="status">共 5 条记录 · 超期 2 条</span>
+      <span class="sync-badge">✓ 已同步</span>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

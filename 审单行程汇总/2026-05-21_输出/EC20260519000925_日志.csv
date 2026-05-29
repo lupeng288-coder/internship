@@ -1,0 +1,10 @@
+﻿file_type,filename,ticket_type,score,status,trip_summary,route,hotel,reasons
+PDF,20260519111943687.pdf,,50,LOW_CONFIDENCE,,,,未识别路线
+PDF,20260519113340384.pdf,,50,LOW_CONFIDENCE,,,,未识别路线
+PDF,20260519113850209.pdf,,100,LOCAL_OK,2026-05-18 东荔湾南站 -> 广东碧江站,东荔湾南站 -> 广东碧江站,,
+PDF,20260519111729156.pdf,铁路电子客票,100,LOCAL_OK,2026年05月18日 平湖站 -> 广州站,平湖站 -> 广州站,,
+PDF,20260519111944748.pdf,,50,LOW_CONFIDENCE,,,,未识别路线
+PDF,20260519113340404.pdf,,50,LOW_CONFIDENCE,,,,未识别路线
+PDF,20260519113552845.pdf,,50,LOW_CONFIDENCE,,,,未识别路线
+PDF,20260519111729942.pdf,铁路电子客票,100,LOCAL_OK,2026年05月18日 广州站 -> 平湖站,广州站 -> 平湖站,,
+PDF,20260519113340923.pdf,,50,LOW_CONFIDENCE,,,,未识别路线

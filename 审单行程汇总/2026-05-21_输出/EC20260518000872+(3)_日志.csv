@@ -1,0 +1,8 @@
+﻿file_type,filename,ticket_type,score,status,trip_summary,route,hotel,reasons
+PDF,20260518165635628.pdf,,50,LOW_CONFIDENCE,,,,未识别路线
+PDF,20260518165634457.pdf,,50,LOW_CONFIDENCE,,,,未识别路线
+PDF,20260518165244426.pdf,,50,LOW_CONFIDENCE,,,佛山市铂睿酒店,未识别路线
+PDF,20260518171143906.pdf,,50,LOW_CONFIDENCE,,,,未识别路线
+PDF,20260518164758243.pdf,铁路电子客票,100,LOCAL_OK,2026年04月22日 广州南站 -> 深圳北站,广州南站 -> 深圳北站,,
+PDF,20260518165634674.pdf,,50,LOW_CONFIDENCE,,,,未识别路线
+PDF,20260518165635296.pdf,,50,LOW_CONFIDENCE,,,,未识别路线
